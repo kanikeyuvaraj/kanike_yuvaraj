@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Kanike Yuvaraj — Software Developer, Full Stack Web Developer, and MCA Graduate from Bengaluru, India."
+  />
+  <meta name="theme-color" content="#0066FF" />
+  <title>Kanike Yuvaraj | Software Developer &amp; Full Stack Web Developer</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- Apply saved or system color theme before first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("ky-portfolio-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (_e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Ambient Background Depth Shapes -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb ambient-orb--blue"></span>
+    <span class="ambient-orb ambient-orb--orange"></span>
+    <span class="ambient-grid"></span>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Kanike Yuvaraj Home">
+        <span class="brand-logo__cube" aria-hidden="true">KY</span>
+        <span class="brand-logo__text">Kanike Yuvaraj</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link is-active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        <li class="nav-links__mobile-cta">
+          <a
+            href="assets/resume/Yuvaraj_Resume.pdf"
+            download="Yuvaraj_Resume.pdf"
+            class="btn btn--primary btn--sm"
+          >
+            <i data-lucide="download" aria-hidden="true"></i>
+            <span>Download Resume</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+          title="Toggle Dark / Light Mode"
+        >
+          <i data-lucide="moon" class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true"></i>
+          <i data-lucide="sun" class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true"></i>
+          <span class="theme-toggle__label" id="theme-toggle-label">Dark</span>
+        </button>
+        <a
+          href="assets/resume/Yuvaraj_Resume.pdf"
+          download="Yuvaraj_Resume.pdf"
+          class="btn btn--primary btn--sm nav-resume-btn"
+        >
+          <i data-lucide="download" aria-hidden="true"></i>
+          <span>Download Resume</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-controls="nav-links"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__content" data-reveal>
+          <div class="hero__badge glass-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Bengaluru, India &bull; Open to Software Developer Roles</span>
+          </div>
+
+          <h1 class="hero__title">Hi, I'm Kanike Yuvaraj.</h1>
+          <p class="hero__subtitle">Software Developer | Full Stack Web Developer | MCA Graduate</p>
+          <p class="hero__description">
+            I build responsive web applications and meaningful digital experiences by combining
+            creativity, technology and problem-solving.
+          </p>
+
+          <div class="hero__cta-group">
+            <a href="#projects" class="btn btn--primary">
+              <span>Explore My Work</span>
+              <i data-lucide="arrow-down-right" aria-hidden="true"></i>
+            </a>
+            <a
+              href="assets/resume/Yuvaraj_Resume.pdf"
+              download="Yuvaraj_Resume.pdf"
+              class="btn btn--secondary"
+            >
+              <i data-lucide="file-down" aria-hidden="true"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero__highlights">
+            <div class="hero-chip neu-chip">
+              <i data-lucide="code-2" aria-hidden="true"></i>
+              <span>Frontend &amp; Full-Stack</span>
+            </div>
+            <div class="hero-chip neu-chip">
+              <i data-lucide="database" aria-hidden="true"></i>
+              <span>MySQL &amp; REST APIs</span>
+            </div>
+            <div class="hero-chip neu-chip">
+              <i data-lucide="graduation-cap" aria-hidden="true"></i>
+              <span>MCA 2024&ndash;2026</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Three.js 3D Interactive Developer Workspace -->
+        <div class="hero__stage" id="hero-stage" aria-label="Interactive 3D developer workspace">
+          <canvas id="hero-3d-canvas" class="hero__canvas"></canvas>
+
+          <!-- WebGL Fallback Workspace (displayed automatically if WebGL is unavailable) -->
+          <div class="webgl-fallback" id="webgl-fallback" hidden>
+            <div class="fallback-scene">
+              <div class="fallback-browser fallback-browser--back">
+                <div class="fallback-dots"><span></span><span></span><span></span></div>
+                <div class="fallback-bars"><span></span><span></span></div>
+              </div>
+              <div class="fallback-laptop">
+                <div class="fallback-laptop__screen">
+                  <div class="fallback-code-line w-80"></div>
+                  <div class="fallback-code-line w-60 accent"></div>
+                  <div class="fallback-code-line w-90"></div>
+                  <div class="fallback-code-line w-50 orange"></div>
+                </div>
+                <div class="fallback-laptop__base"></div>
+              </div>
+              <div class="fallback-db">
+                <span class="fallback-db__ring"></span>
+                <span class="fallback-db__ring"></span>
+                <span class="fallback-db__ring"></span>
+              </div>
+              <span class="fallback-orbit-tag tag-1">&lt;/&gt;</span>
+              <span class="fallback-orbit-tag tag-2">{ JS }</span>
+              <span class="fallback-orbit-tag tag-3">SQL</span>
+            </div>
+          </div>
+
+          <div class="stage-hud glass-pill" aria-hidden="true">
+            <i data-lucide="move-3d" aria-hidden="true"></i>
+            <span>Interactive 3D Workspace &bull; Move cursor to orbit</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME ==================== -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Engineering Responsive Interfaces &amp; Full-Stack Systems</h2>
+        </div>
+
+        <div class="about__layout">
+          <div class="about__story glass-card" data-reveal>
+            <div class="about__quote-mark" aria-hidden="true">
+              <i data-lucide="terminal" aria-hidden="true"></i>
+            </div>
+            <p class="about__intro">
+              I'm an MCA graduate with practical experience in web development, frontend
+              engineering and full-stack application development.
+            </p>
+            <p class="about__intro">
+              I've worked on real-world websites, developed responsive interfaces and contributed
+              to software projects involving frontend-backend integration, databases and application
+              functionality.
+            </p>
+            <div class="about__meta-row">
+              <div class="about-meta">
+                <i data-lucide="map-pin" aria-hidden="true"></i>
+                <span>Bengaluru, Karnataka, India</span>
+              </div>
+              <div class="about-meta">
+                <i data-lucide="languages" aria-hidden="true"></i>
+                <span>English, Kannada, Telugu, Hindi</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__cards">
+            <article class="info-card neu-card tilt-card" data-reveal>
+              <div class="info-card__icon info-card__icon--blue">
+                <i data-lucide="graduation-cap" aria-hidden="true"></i>
+              </div>
+              <div class="info-card__body">
+                <h3>MCA Graduate &ndash; 2024&ndash;2026</h3>
+                <p>
+                  Master of Computer Applications at SFS De Sales College (Autonomous), grounded in
+                  Data Analytics, Computer Networks, Operating Systems, and Data Structures &amp;
+                  Algorithms.
+                </p>
+              </div>
+            </article>
+
+            <article class="info-card neu-card tilt-card" data-reveal>
+              <div class="info-card__icon info-card__icon--orange">
+                <i data-lucide="layout" aria-hidden="true"></i>
+              </div>
+              <div class="info-card__body">
+                <h3>Web Development Experience</h3>
+                <p>
+                  Built and maintained production websites including RaakSapphire.com, Steamit.org,
+                  and LMS.Rosbotz.com with responsive layouts, cross-browser polish, and speed
+                  optimization.
+                </p>
+              </div>
+            </article>
+
+            <article class="info-card neu-card tilt-card" data-reveal>
+              <div class="info-card__icon info-card__icon--blue">
+                <i data-lucide="layers" aria-hidden="true"></i>
+              </div>
+              <div class="info-card__body">
+                <h3>Full-Stack Project Experience</h3>
+                <p>
+                  Integrated client interfaces with backend APIs, PHP, and relational MySQL
+                  databases across learning platforms, appointment systems, and community web
+                  apps.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS ==================== -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">Technical Skills</span>
+          <h2 class="section-title">Interactive 3D Technology Stack</h2>
+          <p class="section-subtitle">
+            Hover or focus any 3D technology tile to reveal its name and inspect the stack.
+          </p>
+        </div>
+
+        <div class="skills-controls" data-reveal role="tablist" aria-label="Skill Categories">
+          <button type="button" class="filter-btn is-active" data-skill-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-skill-filter="web" role="tab" aria-selected="false">Programming &amp; Web</button>
+          <button type="button" class="filter-btn" data-skill-filter="database" role="tab" aria-selected="false">Databases</button>
+          <button type="button" class="filter-btn" data-skill-filter="tools" role="tab" aria-selected="false">Tools</button>
+          <button type="button" class="filter-btn" data-skill-filter="core" role="tab" aria-selected="false">Core Concepts</button>
+          <button type="button" class="filter-btn" data-skill-filter="datascience" role="tab" aria-selected="false">Data Science</button>
+          <button type="button" class="filter-btn" data-skill-filter="additional" role="tab" aria-selected="false">Additional</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Programming and Web -->
+          <div class="skill-card" data-category="web" tabindex="0" aria-label="HTML5 — Programming and Web">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--orange">
+                <i data-lucide="file-code-2" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">&lt;5&gt;</span>
+              <span class="skill-card__category">Programming &amp; Web</span>
+              <span class="skill-card__name">HTML5</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="web" tabindex="0" aria-label="CSS3 — Programming and Web">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--blue">
+                <i data-lucide="palette" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">#3</span>
+              <span class="skill-card__category">Programming &amp; Web</span>
+              <span class="skill-card__name">CSS3</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="web" tabindex="0" aria-label="JavaScript — Programming and Web">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--orange">
+                <i data-lucide="braces" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">JS</span>
+              <span class="skill-card__category">Programming &amp; Web</span>
+              <span class="skill-card__name">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="web" tabindex="0" aria-label="Python — Programming and Web">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--blue">
+                <i data-lucide="terminal-square" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">PY</span>
+              <span class="skill-card__category">Programming &amp; Web</span>
+              <span class="skill-card__name">Python</span>
+            </div>
+          </div>
+
+          <!-- Databases -->
+          <div class="skill-card" data-category="database" tabindex="0" aria-label="MySQL — Databases">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--blue">
+                <i data-lucide="database" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">SQL</span>
+              <span class="skill-card__category">Databases</span>
+              <span class="skill-card__name">MySQL</span>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-card" data-category="tools" tabindex="0" aria-label="Git — Tools">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--orange">
+                <i data-lucide="git-branch" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">GIT</span>
+              <span class="skill-card__category">Tools</span>
+              <span class="skill-card__name">Git</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="tools" tabindex="0" aria-label="GitHub — Tools">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--blue">
+                <i data-lucide="github" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">GH</span>
+              <span class="skill-card__category">Tools</span>
+              <span class="skill-card__name">GitHub</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="tools" tabindex="0" aria-label="VS Code — Tools">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--blue">
+                <i data-lucide="code" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">VSC</span>
+              <span class="skill-card__category">Tools</span>
+              <span class="skill-card__name">VS Code</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="tools" tabindex="0" aria-label="Postman — Tools">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--orange">
+                <i data-lucide="send" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">PM</span>
+              <span class="skill-card__category">Tools</span>
+              <span class="skill-card__name">Postman</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="tools" tabindex="0" aria-label="Docker — Tools">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--blue">
+                <i data-lucide="container" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">DCK</span>
+              <span class="skill-card__category">Tools</span>
+              <span class="skill-card__name">Docker</span>
+            </div>
+          </div>
+
+          <!-- Core Concepts -->
+          <div class="skill-card" data-category="core" tabindex="0" aria-label="Data Structures — Core Concepts">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--blue">
+                <i data-lucide="network" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">DSA</span>
+              <span class="skill-card__category">Core Concepts</span>
+              <span class="skill-card__name">Data Structures</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="core" tabindex="0" aria-label="DBMS — Core Concepts">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--orange">
+                <i data-lucide="hard-drive" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">DBMS</span>
+              <span class="skill-card__category">Core Concepts</span>
+              <span class="skill-card__name">DBMS</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="core" tabindex="0" aria-label="OOP — Core Concepts">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--blue">
+                <i data-lucide="boxes" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">OOP</span>
+              <span class="skill-card__category">Core Concepts</span>
+              <span class="skill-card__name">OOP</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="core" tabindex="0" aria-label="REST APIs — Core Concepts">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--orange">
+                <i data-lucide="webhook" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">API</span>
+              <span class="skill-card__category">Core Concepts</span>
+              <span class="skill-card__name">REST APIs</span>
+            </div>
+          </div>
+
+          <!-- Data Science -->
+          <div class="skill-card" data-category="datascience" tabindex="0" aria-label="NumPy — Data Science">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--blue">
+                <i data-lucide="grid-3x3" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">NP</span>
+              <span class="skill-card__category">Data Science</span>
+              <span class="skill-card__name">NumPy</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="datascience" tabindex="0" aria-label="Pandas — Data Science">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--orange">
+                <i data-lucide="table-2" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">PD</span>
+              <span class="skill-card__category">Data Science</span>
+              <span class="skill-card__name">Pandas</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="datascience" tabindex="0" aria-label="Matplotlib — Data Science">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--blue">
+                <i data-lucide="bar-chart-3" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">PLT</span>
+              <span class="skill-card__category">Data Science</span>
+              <span class="skill-card__name">Matplotlib</span>
+            </div>
+          </div>
+
+          <!-- Additional Project Technology -->
+          <div class="skill-card" data-category="additional" tabindex="0" aria-label="PHP — Additional Project Technology">
+            <div class="skill-card__inner">
+              <div class="skill-card__badge skill-card__badge--orange">
+                <i data-lucide="server" aria-hidden="true"></i>
+              </div>
+              <span class="skill-card__glyph">PHP</span>
+              <span class="skill-card__category">Project Technology</span>
+              <span class="skill-card__name">PHP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+    <section id="experience" class="section experience">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">Professional Experience</span>
+          <h2 class="section-title">Career &amp; Internship Timeline</h2>
+        </div>
+
+        <div class="timeline" id="experience-timeline">
+          <div class="timeline__track" aria-hidden="true">
+            <div class="timeline__progress" id="timeline-progress"></div>
+          </div>
+
+          <!-- Role 1 -->
+          <article class="timeline__item" data-reveal>
+            <div class="timeline__node timeline__node--blue" aria-hidden="true">
+              <i data-lucide="briefcase" aria-hidden="true"></i>
+            </div>
+            <div class="timeline__card glass-card tilt-card">
+              <div class="timeline__head">
+                <div>
+                  <span class="timeline__date">April 2026 &ndash; September 2026</span>
+                  <h3>RAAK Sapphire Pvt. Ltd.</h3>
+                  <p class="timeline__role">Web Developer</p>
+                </div>
+                <span class="timeline__location">
+                  <i data-lucide="map-pin" aria-hidden="true"></i>
+                  Bengaluru, India
+                </span>
+              </div>
+
+              <ul class="timeline__list">
+                <li>Developed and maintained responsive websites.</li>
+                <li>Worked on RaakSapphire.com, Steamit.org and LMS.Rosbotz.com.</li>
+                <li>Implemented responsive user interfaces.</li>
+                <li>Contributed to debugging, optimization and deployment.</li>
+              </ul>
+
+              <div class="timeline__links">
+                <a href="https://raaksapphire.com/" target="_blank" rel="noopener noreferrer" class="site-pill">
+                  <span>raaksapphire.com</span>
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                </a>
+                <a href="https://steamit.org/" target="_blank" rel="noopener noreferrer" class="site-pill">
+                  <span>steamit.org</span>
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                </a>
+                <a href="https://lms.rosbotz.com/" target="_blank" rel="noopener noreferrer" class="site-pill">
+                  <span>lms.rosbotz.com</span>
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 2 -->
+          <article class="timeline__item" data-reveal>
+            <div class="timeline__node timeline__node--orange" aria-hidden="true">
+              <i data-lucide="layers" aria-hidden="true"></i>
+            </div>
+            <div class="timeline__card glass-card tilt-card">
+              <div class="timeline__head">
+                <div>
+                  <span class="timeline__date">September 2025 &ndash; October 2025</span>
+                  <h3>White and Box &ndash; Tech Products and Services</h3>
+                  <p class="timeline__role">Full Stack Web Development Intern</p>
+                </div>
+                <span class="timeline__location">
+                  <i data-lucide="map-pin" aria-hidden="true"></i>
+                  Bengaluru, India
+                </span>
+              </div>
+
+              <ul class="timeline__list">
+                <li>Developed a personal portfolio website and dynamic blog page.</li>
+                <li>Contributed to an Appointment Management System.</li>
+                <li>Worked on frontend and backend integration.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 3 -->
+          <article class="timeline__item" data-reveal>
+            <div class="timeline__node timeline__node--blue" aria-hidden="true">
+              <i data-lucide="monitor-smartphone" aria-hidden="true"></i>
+            </div>
+            <div class="timeline__card glass-card tilt-card">
+              <div class="timeline__head">
+                <div>
+                  <span class="timeline__date">June 2024 &ndash; July 2024</span>
+                  <h3>Vtech Solutions</h3>
+                  <p class="timeline__role">Front End Development Intern</p>
+                </div>
+                <span class="timeline__location">
+                  <i data-lucide="map-pin" aria-hidden="true"></i>
+                  Bengaluru, India
+                </span>
+              </div>
+
+              <ul class="timeline__list">
+                <li>Developed responsive web pages using HTML, CSS and JavaScript.</li>
+                <li>Worked on user-friendly interfaces.</li>
+                <li>Improved performance and cross-browser compatibility.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FEATURED PROJECTS ==================== -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">Featured Projects</span>
+          <h2 class="section-title">3D Product &amp; Web Showcases</h2>
+          <p class="section-subtitle">
+            Interactive 3D mockups highlighting full-stack platforms, community solutions, and live
+            production sites.
+          </p>
+        </div>
+
+        <div class="projects-stack">
+          <!-- Project 1: ROSBOTZ LMS (3D Laptop Mockup) -->
+          <article class="project-card glass-card" data-reveal>
+            <div class="project-card__visual">
+              <div class="mockup-3d-wrap tilt-card" data-tilt-intensity="10">
+                <div class="laptop-3d">
+                  <div class="laptop-3d__lid">
+                    <div class="laptop-3d__camera"></div>
+                    <div class="laptop-3d__screen lms-screen">
+                      <div class="lms-topbar">
+                        <span class="lms-brand">ROSBOTZ LMS</span>
+                        <span class="lms-pill">STEM &amp; AI</span>
+                      </div>
+                      <div class="lms-body">
+                        <aside class="lms-sidebar">
+                          <span class="lms-nav-dot is-on"></span>
+                          <span class="lms-nav-dot"></span>
+                          <span class="lms-nav-dot"></span>
+                          <span class="lms-nav-dot"></span>
+                        </aside>
+                        <div class="lms-main">
+                          <div class="lms-video-box">
+                            <span class="lms-play"><i data-lucide="play" aria-hidden="true"></i></span>
+                            <div class="lms-video-meta">
+                              <strong>Robotics &amp; Coding Module</strong>
+                              <span>Video Lesson &bull; Interactive Lab</span>
+                            </div>
+                          </div>
+                          <div class="lms-widgets">
+                            <div class="lms-widget">
+                              <span class="lms-widget__label">Course Content</span>
+                              <div class="lms-bar"><span style="width: 78%"></span></div>
+                            </div>
+                            <div class="lms-widget">
+                              <span class="lms-widget__label">Quiz &amp; Progress</span>
+                              <div class="lms-bar lms-bar--orange"><span style="width: 64%"></span></div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="laptop-3d__base">
+                    <div class="laptop-3d__notch"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card__content">
+              <span class="project-category">Full-Stack Development</span>
+              <h3>ROSBOTZ LMS</h3>
+              <p class="project-description">
+                A learning management platform for robotics, coding, AI and STEM education.
+              </p>
+
+              <ul class="feature-tags" aria-label="ROSBOTZ LMS features">
+                <li>Responsive UI</li>
+                <li>Course content</li>
+                <li>Video lessons</li>
+                <li>Quizzes</li>
+                <li>Learning progress</li>
+                <li>Database integration</li>
+              </ul>
+
+              <div class="project-card__actions">
+                <a
+                  href="https://lms.rosbotz.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--primary btn--sm"
+                >
+                  <span>Visit Live LMS</span>
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: WASTE WISE (3D Browser Mockup) -->
+          <article class="project-card project-card--reverse glass-card" data-reveal>
+            <div class="project-card__visual">
+              <div class="mockup-3d-wrap tilt-card" data-tilt-intensity="10">
+                <div class="browser-3d">
+                  <div class="browser-3d__bar">
+                    <div class="browser-dots" aria-hidden="true">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <div class="browser-url">wastewise / donations</div>
+                  </div>
+                  <div class="browser-3d__viewport wastewise-ui">
+                    <div class="ww-header">
+                      <strong>Waste Wise</strong>
+                      <span>Donor &harr; NGO Hub</span>
+                    </div>
+                    <div class="ww-grid">
+                      <div class="ww-item">
+                        <div class="ww-item__icon ww-item__icon--blue">
+                          <i data-lucide="shirt" aria-hidden="true"></i>
+                        </div>
+                        <span class="ww-item__title">Clothes</span>
+                        <span class="ww-item__tag">Available</span>
+                      </div>
+                      <div class="ww-item">
+                        <div class="ww-item__icon ww-item__icon--orange">
+                          <i data-lucide="book-open" aria-hidden="true"></i>
+                        </div>
+                        <span class="ww-item__title">Books</span>
+                        <span class="ww-item__tag">NGO Pickup</span>
+                      </div>
+                      <div class="ww-item">
+                        <div class="ww-item__icon ww-item__icon--blue">
+                          <i data-lucide="armchair" aria-hidden="true"></i>
+                        </div>
+                        <span class="ww-item__title">Furniture</span>
+                        <span class="ww-item__tag">Reuse Ready</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card__content">
+              <span class="project-category project-category--orange">Web Development</span>
+              <h3>WASTE WISE</h3>
+              <p class="project-description">
+                A donation platform connecting individuals with NGOs and people in need to
+                encourage the reuse of clothes, books and furniture.
+              </p>
+
+              <ul class="feature-tags" aria-label="Waste Wise technologies">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>MySQL</li>
+              </ul>
+
+              <div class="project-card__note">
+                <i data-lucide="recycle" aria-hidden="true"></i>
+                <span>Upload reusable items &bull; Connect donors with recipients</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: PROFESSIONAL WEBSITES (Interactive 3D Browser Showcase) -->
+          <article class="project-card glass-card" data-reveal>
+            <div class="project-card__visual">
+              <div class="mockup-3d-wrap tilt-card" data-tilt-intensity="9">
+                <div class="browser-trio" id="pro-sites-showcase">
+                  <div class="browser-3d browser-3d--main">
+                    <div class="browser-3d__bar">
+                      <div class="browser-dots" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                      </div>
+                      <div class="browser-url" id="showcase-url">https://raaksapphire.com/</div>
+                    </div>
+                    <div class="browser-3d__viewport pro-preview" id="showcase-preview">
+                      <div class="pro-preview__badge" id="showcase-badge">Corporate &amp; Web Platform</div>
+                      <h4 id="showcase-title">RAAK Sapphire</h4>
+                      <p id="showcase-desc">
+                        Responsive enterprise website built and maintained for RAAK Sapphire Pvt.
+                        Ltd. with clean UI and performance optimization.
+                      </p>
+                      <div class="pro-preview__blocks" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                      </div>
+                      <a
+                        id="showcase-link"
+                        href="https://raaksapphire.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="pro-preview__cta"
+                      >
+                        <span>Open Live Site</span>
+                        <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card__content">
+              <span class="project-category">Production Websites</span>
+              <h3>PROFESSIONAL WEBSITES</h3>
+              <p class="project-description">
+                Live production websites developed, enhanced, debugged, and deployed across
+                corporate, STEM education, and e-learning domains.
+              </p>
+
+              <div class="site-switcher" role="group" aria-label="Select live website preview">
+                <button
+                  type="button"
+                  class="site-switch-btn is-active"
+                  data-site-key="raak"
+                >
+                  RAAK Sapphire
+                </button>
+                <button
+                  type="button"
+                  class="site-switch-btn"
+                  data-site-key="steamit"
+                >
+                  STEAM IT
+                </button>
+                <button
+                  type="button"
+                  class="site-switch-btn"
+                  data-site-key="rosbotz"
+                >
+                  ROSBOTZ LMS
+                </button>
+              </div>
+
+              <div class="project-links-list">
+                <a href="https://raaksapphire.com/" target="_blank" rel="noopener noreferrer" class="site-pill">
+                  <span>RAAK Sapphire</span>
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                </a>
+                <a href="https://steamit.org/" target="_blank" rel="noopener noreferrer" class="site-pill">
+                  <span>STEAM IT</span>
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                </a>
+                <a href="https://lms.rosbotz.com/" target="_blank" rel="noopener noreferrer" class="site-pill">
+                  <span>ROSBOTZ LMS</span>
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION & CERTIFICATIONS ==================== -->
+    <section id="education" class="section education">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">Education &amp; Certifications</span>
+          <h2 class="section-title">Academic Foundation &amp; Credentials</h2>
+        </div>
+
+        <div class="edu-cert-grid">
+          <div class="edu-column">
+            <h3 class="column-label">
+              <i data-lucide="graduation-cap" aria-hidden="true"></i>
+              <span>Education</span>
+            </h3>
+
+            <article class="edu-card glass-card tilt-card" data-reveal>
+              <span class="edu-card__year">2024&ndash;2026</span>
+              <h4>Master of Computer Applications (MCA)</h4>
+              <p class="edu-card__school">SFS De Sales College (Autonomous)</p>
+              <p class="edu-card__location">Bengaluru, India</p>
+              <p class="edu-card__coursework">
+                Coursework: Data Analytics, Computer Networks, Operating Systems, Data Structures
+                &amp; Algorithms.
+              </p>
+            </article>
+
+            <article class="edu-card glass-card tilt-card" data-reveal>
+              <span class="edu-card__year">2021&ndash;2024</span>
+              <h4>Bachelor of Computer Applications (BCA)</h4>
+              <p class="edu-card__school">SVR College of Commerce and Management Studies</p>
+              <p class="edu-card__location">Bengaluru, India</p>
+              <p class="edu-card__coursework">
+                Coursework: Object-Oriented Programming (OOP), Python, Java, Software Engineering.
+              </p>
+            </article>
+          </div>
+
+          <div class="cert-column">
+            <h3 class="column-label">
+              <i data-lucide="award" aria-hidden="true"></i>
+              <span>Certifications</span>
+            </h3>
+
+            <article class="cert-card neu-card tilt-card" data-reveal>
+              <div class="cert-card__icon cert-card__icon--blue">
+                <i data-lucide="badge-check" aria-hidden="true"></i>
+              </div>
+              <div class="cert-card__body">
+                <span class="cert-card__date">March 2025 &ndash; April 2025</span>
+                <h4>TCS iON Career Edge &ndash; Young Professional</h4>
+                <p>
+                  Focused on communication, presentation, soft skills, interview readiness, IT
+                  fundamentals, accounting basics, and an introduction to Artificial Intelligence.
+                </p>
+              </div>
+            </article>
+
+            <article class="cert-card neu-card tilt-card" data-reveal>
+              <div class="cert-card__icon cert-card__icon--orange">
+                <i data-lucide="bar-chart-2" aria-hidden="true"></i>
+              </div>
+              <div class="cert-card__body">
+                <span class="cert-card__date">May 2025 &ndash; July 2025</span>
+                <h4>SWAYAM &ndash; Python for Data Science</h4>
+                <p>
+                  Covered Python-based data analysis using NumPy and Pandas, data visualization,
+                  statistical analysis, preprocessing, and exploratory data analysis (EDA).
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Let's Build Something Amazing Together.</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-card" data-reveal>
+            <h3>Direct Contact Details</h3>
+            <p class="contact-info__lead">
+              Available for full-time software developer roles, full-stack web projects, and
+              collaborative engineering opportunities.
+            </p>
+
+            <ul class="contact-details">
+              <li>
+                <span class="contact-icon"><i data-lucide="user" aria-hidden="true"></i></span>
+                <div>
+                  <span class="contact-label">Name</span>
+                  <strong>Kanike Yuvaraj</strong>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon"><i data-lucide="mail" aria-hidden="true"></i></span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:kanikeyuvaraj@gmail.com">kanikeyuvaraj@gmail.com</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon"><i data-lucide="phone" aria-hidden="true"></i></span>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+916364136930">+91 6364136930</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon"><i data-lucide="map-pin" aria-hidden="true"></i></span>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span>Bengaluru, Karnataka, India</span>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon"><i data-lucide="linkedin" aria-hidden="true"></i></span>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <a
+                    href="https://linkedin.com/in/yuva-raj-a5b8b6263/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    linkedin.com/in/yuva-raj-a5b8b6263/
+                  </a>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-actions">
+              <a href="mailto:kanikeyuvaraj@gmail.com" class="btn btn--primary btn--sm">
+                <i data-lucide="mail" aria-hidden="true"></i>
+                <span>Email</span>
+              </a>
+              <a href="tel:+916364136930" class="btn btn--secondary btn--sm">
+                <i data-lucide="phone" aria-hidden="true"></i>
+                <span>Phone</span>
+              </a>
+              <a
+                href="https://linkedin.com/in/yuva-raj-a5b8b6263/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary btn--sm"
+              >
+                <i data-lucide="linkedin" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card" id="contact-form" novalidate data-reveal>
+            <h3>Send a Message</h3>
+            <p class="contact-form__hint">
+              Validated messages prepare an email draft directly to
+              <code>kanikeyuvaraj@gmail.com</code> (or post via a configured email endpoint).
+            </p>
+
+            <div class="form-group">
+              <label for="contact-name">Your Name</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                placeholder="e.g., Priya Sharma"
+                autocomplete="name"
+                required
+              />
+              <span class="field-error" id="error-name" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+              <span class="field-error" id="error-email" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                placeholder="Project collaboration or role inquiry"
+                required
+              />
+              <span class="field-error" id="error-subject" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                placeholder="Tell me about your project or opportunity..."
+                required
+              ></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full" id="contact-submit-btn">
+              <i data-lucide="send" aria-hidden="true"></i>
+              <span>Validate &amp; Compose Email</span>
+            </button>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="footer-year">2026</span> Kanike Yuvaraj. Built with HTML5, CSS3, Vanilla JS &amp; Three.js.</p>
+      <a href="#home" class="footer__top">
+        <span>Back to top</span>
+        <i data-lucide="arrow-up" aria-hidden="true"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Permitted CDN Libraries -->
+  <script defer src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+
+  <!-- Portfolio Vanilla JS Modules -->
+  <script defer src="js/three-scene.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/interactions.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

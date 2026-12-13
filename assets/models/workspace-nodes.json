@@ -1,0 +1,17 @@
+{
+  "workspace": "Kanike Yuvaraj 3D Developer Workspace",
+  "palette": {
+    "electricBlue": "#0066FF",
+    "skyCyan": "#0EA5E9",
+    "vibrantOrange": "#FF6B1A",
+    "surfaceWhite": "#F8FAFF"
+  },
+  "orbitingNodes": [
+    { "label": "HTML5", "color": "#FF6B1A", "radius": 3.25, "speed": 0.42, "yOffset": 0.65, "phase": 0.0 },
+    { "label": "CSS3", "color": "#0066FF", "radius": 3.4, "speed": 0.36, "yOffset": -0.35, "phase": 1.05 },
+    { "label": "JS", "color": "#F59E0B", "radius": 3.1, "speed": 0.48, "yOffset": 0.9, "phase": 2.1 },
+    { "label": "PY", "color": "#2563EB", "radius": 3.55, "speed": 0.34, "yOffset": -0.65, "phase": 3.15 },
+    { "label": "SQL", "color": "#0EA5E9", "radius": 3.2, "speed": 0.4, "yOffset": 0.2, "phase": 4.2 },
+    { "label": "API", "color": "#FF6B1A", "radius": 3.35, "speed": 0.45, "yOffset": -0.1, "phase": 5.25 }
+  ]
+}

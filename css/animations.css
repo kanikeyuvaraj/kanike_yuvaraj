@@ -1,0 +1,102 @@
+/* ==========================================================================
+   Animations, Keyframes, Scroll Reveals & Reduced Motion Support
+   ========================================================================== */
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 107, 26, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 9px rgba(255, 107, 26, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 107, 26, 0);
+  }
+}
+
+@keyframes orbDrift {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(22px, -18px) scale(1.06);
+  }
+}
+
+.pulse-dot {
+  animation: pulseRing 2.2s infinite;
+}
+
+.ambient-orb--blue {
+  animation: orbDrift 14s ease-in-out infinite;
+}
+
+.ambient-orb--orange {
+  animation: orbDrift 18s ease-in-out infinite reverse;
+}
+
+/* Fallback CSS 3D Floating Motion */
+.fallback-laptop {
+  animation: floatSlow 5.2s ease-in-out infinite;
+}
+
+.fallback-browser {
+  animation: floatSlow 4.6s ease-in-out infinite 0.5s;
+}
+
+.fallback-db {
+  animation: floatSlow 5.8s ease-in-out infinite 0.8s;
+}
+
+.fallback-orbit-tag {
+  animation: floatSlow 4s ease-in-out infinite 0.3s;
+}
+
+/* Scroll Reveal Transitions (progressive enhancement when JS is active) */
+.has-reveal-js [data-reveal] {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.52s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.has-reveal-js [data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Smooth 3D Tilt Cards */
+.tilt-card {
+  will-change: transform;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s ease;
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}
